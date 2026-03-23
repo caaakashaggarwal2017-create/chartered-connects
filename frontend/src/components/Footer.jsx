@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Scale, Mail, Phone, MapPin, ExternalLink } from 'lucide-react'
+import { Scale, ExternalLink } from 'lucide-react'
 
 export default function Footer() {
   return (
@@ -54,18 +54,6 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold text-white mb-4 text-sm">Connect</h3>
             <ul className="space-y-3 text-sm">
-              <li className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-gold-500 flex-shrink-0" />
-                <span>support@caconnect.in</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-gold-500 flex-shrink-0" />
-                <span>+91 98765 43210</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-gold-500 flex-shrink-0 mt-0.5" />
-                <span>ICAI Bhawan, New Delhi - 110002</span>
-              </li>
               <li>
                 <a href="https://www.icai.org" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-gold-400 transition-colors">
                   <ExternalLink className="w-3.5 h-3.5" /> ICAI Official Website

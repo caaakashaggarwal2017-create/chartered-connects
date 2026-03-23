@@ -10,7 +10,7 @@ const MOCK_STUDENT = {
   skills: ['Tally ERP', 'GST Compliance', 'Statutory Audit', 'Excel/Advanced Excel', 'ITR Filing'],
   available_from: '2024-04-01', languages: ['Hindi', 'English', 'Marathi'],
   about: 'Passionate and motivated CA Intermediate student with a strong foundation in audit and GST compliance. Looking for a challenging articleship with a reputed firm where I can apply my knowledge and grow professionally.',
-  icai_reg_no: 'IND/100001/2022', phone: '+91 98765 43210',
+  icai_reg_no: 'IND/100001/2022', phone: '',
   email: 'arjun.sharma@demo.com', resume_url: null,
   preferred_cities: ['Mumbai', 'Pune', 'Navi Mumbai'],
 }
