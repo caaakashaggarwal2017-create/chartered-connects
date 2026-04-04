@@ -1,0 +1,26 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Proxy /api/* and /uploads/* to the Render backend
+# This avoids CORS issues and requires zero frontend code changes
+[[redirects]]
+  from = "/api/*"
+  to = "https://chartered-connects.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/uploads/*"
+  to = "https://chartered-connects.onrender.com/uploads/:splat"
+  status = 200
+  force = true
+
+# SPA fallback — all routes serve index.html (required for React Router)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
